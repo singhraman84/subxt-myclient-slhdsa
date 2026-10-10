@@ -116,7 +116,7 @@ cargo build --release
 - **Run the client:**
 cargo run --release -- sha2-128s
 
-The SLH-DSA varaint can be passed as CLI arguement as shown in the above command. All variants that can be passed as arguemnt and run are: sha2_128s, sha2_128f, sha2_192s, sha2_192f, sha2_256s, sha2_256f, shake_128s, shake_128f, shake_192s, shake_192f, shake_256s and shake_256f. The number of transactions, keygen, ledger, extrinsic etc can be changed in the main.rs and rebuild the project. 
+The SLH-DSA varaint can be passed as CLI arguement as shown in the above command. All variants that can be passed as arguemnt and run are: sha2-128s, sha2-128f, sha2-192s, sha2-192f, sha2-256s, sha2-256f, shake-128s, shake-128f, shake-192s, shake-192f, shake-256s and shake-256f. The number of transactions, keygen, ledger, extrinsic etc can be changed in the main.rs and rebuild the project. 
 
 This will use the modified subxt library (from my GitHub repo) and submit extrisnsics signed using ser25519, ECDSA, varaints of SLH-DSA and submit them to the running solochain. 
 
